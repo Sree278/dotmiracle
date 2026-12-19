@@ -1008,6 +1008,79 @@
   "read_time": 0
  },
  {
+  "id": 38,
+  "kind": "location",
+  "slug": "tambaram",
+  "title": "SEO for Tambaram and south Chennai businesses",
+  "summary": "DotMiracle works from Perungalathur, inside Tambaram. Local businesses in Tambaram, Chromepet, Pallavaram and Selaiyur get help being found on Google Search and Maps, with a meeting nearby when a project needs one.",
+  "category": "Tambaram",
+  "artwork": "local",
+  "tone": "sand",
+  "sort_order": 30,
+  "featured": false,
+  "content": [
+   {
+    "faq": [
+     {
+      "question": "Is DotMiracle based in Tambaram?",
+      "answer": "Yes. DotMiracle works from Perungalathur, inside Tambaram City Municipal Corporation on the GST Road side of south Chennai. Clients do not visit that address; most work happens remotely, and a meeting at your premises can be arranged when it helps."
+     },
+     {
+      "question": "Which areas around Tambaram do you work with?",
+      "answer": "Tambaram (East and West), Perungalathur, Chromepet, Pallavaram, Selaiyur, Vandalur, Guduvanchery, Medavakkam, Velachery, Sholinganallur, Chengalpattu and the rest of Chennai."
+     },
+     {
+      "question": "Can you help my business show up on Google Maps around Tambaram?",
+      "answer": "Map results depend mostly on your Google Business Profile, its category and service area, real customer reviews and how well your website backs up the listing. We work on all of these. Nobody can promise a position."
+     },
+     {
+      "question": "How do I get started?",
+      "answer": "Send one page of your website and the area you serve through the contact page. We reply with the first changes we would make, before any paid work is agreed."
+     }
+    ],
+    "body": "Customers here search by locality as much as by city: Chromepet, Pallavaram, Selaiyur, East Tambaram, Sembakkam, Perungalathur. A clinic, coaching centre, builder or shop along GST Road should make it clear which of these places it really serves, on its Google Business Profile and on one strong service page, instead of a thin page for every neighbourhood.",
+    "search": {
+     "title": "SEO and Google Maps Help in Tambaram, Chennai",
+     "description": "Local SEO and Google Business Profile help for businesses in Tambaram, Chromepet, Pallavaram and Selaiyur, from a studio based in Perungalathur."
+    },
+    "heading": "Be the obvious choice for nearby searches"
+   },
+   {
+    "body": "We start with how customers find you today: your Google Business Profile, the pages that should appear for your main service, and the path a visitor takes to call or enquire. Fixes come in order of impact: the profile's category, services and service area first, then the page behind it, then reviews from real customers and consistent business details across the sites people use.",
+    "heading": "What local SEO covers around Tambaram"
+   },
+   {
+    "body": "Tambaram's colleges, hospitals and clinics, builders and interior designers along GST Road, and shops and services in Chromepet and Pallavaram all depend on nearby searches. Each enquiry should show which page and search brought it, so you can see what is worth more effort.",
+    "links": [
+     {
+      "href": "/services/local-seo/",
+      "label": "Local SEO service scope"
+     },
+     {
+      "href": "/services/seo-audits/",
+      "label": "Start with a free page review"
+     },
+     {
+      "href": "/industries/clinics/",
+      "label": "SEO for clinics"
+     },
+     {
+      "href": "/contact/",
+      "label": "Send your website"
+     }
+    ],
+    "heading": "Measure enquiries, not just positions"
+   }
+  ],
+  "deliverables": [
+   "A Google Business Profile review: category, services and service area",
+   "One service page that answers price, timing and location questions",
+   "A plain list of the localities you really serve",
+   "Enquiries tracked by page and source"
+  ],
+  "read_time": 0
+ },
+ {
   "id": 16,
   "kind": "industry",
   "slug": "homestays-resorts",
@@ -1724,8 +1797,8 @@
   "id": 32,
   "kind": "hub",
   "slug": "locations",
-  "title": "Locations we serve in Kerala",
-  "summary": "Region-specific search briefs for Kochi, Trivandrum, Calicut, Thrissur, and businesses serving multiple districts. These are service areas, not branch offices.",
+  "title": "Locations we serve: Tambaram, Chennai and Kerala",
+  "summary": "Search briefs for Tambaram and south Chennai, where the studio is based, and for Kochi, Trivandrum, Calicut, Thrissur and businesses serving several Kerala districts. Kerala pages are service areas, not branch offices.",
   "category": "Locations",
   "artwork": "local",
   "tone": "clay",
@@ -1735,8 +1808,8 @@
    {
     "body": "Use a city brief when local availability, travel, appointments, or collection arrangements matter. A business with the same offer across several districts may be better served by one regional page. Trivandrum and Thiruvananthapuram share one brief, as do Calicut and Kozhikode.",
     "search": {
-     "title": "Kerala SEO Service Areas & City Guides",
-     "description": "SEO service coverage in Kochi, Trivandrum, Calicut, Thrissur and across Kerala, built around genuine local customer needs, not duplicate city pages."
+     "title": "SEO Service Areas: Tambaram, Chennai & Kerala",
+     "description": "SEO coverage from our Tambaram base across south Chennai, and in Kochi, Trivandrum, Calicut and Thrissur, built around genuine local customer needs."
     },
     "heading": "Choose the place your customers need you",
     "directory": "location"
