@@ -32,6 +32,7 @@ export function pageHeading(item) {
 export const homeTitle = 'SEO Services for Businesses Across India | DotMiracle';
 export const homeDescription = 'DotMiracle helps businesses across India get found with local SEO, technical SEO, audits and content strategy. Based in Chennai.';
 export function marketForRoute(path) {
+  if (path === '/locations/tambaram/') return 'Chennai';
   if (path === '/locations/' || path.startsWith('/locations/')) return 'Kerala';
   if (path === '/industries/ecommerce/') return 'Across India';
   return ['/industries/exporters/', '/services/international-seo/'].includes(path) ? 'International' : 'Kerala & beyond';

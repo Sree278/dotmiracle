@@ -14,7 +14,7 @@ function App() {
   const aliases: Record<string, string> = { '/locations/trivandrum/': '/locations/thiruvananthapuram/', '/locations/kozhikode/': '/locations/calicut/', '/services/seo-audit/': '/services/seo-audits/', '/industries/hotels-resorts/': '/industries/homestays-resorts/' }
   const canonicalPath = aliases[path] || path
   const selected = canonicalPath === '/contact/' ? new URLSearchParams(window.location.search).get('market') : null
-  const enquiryMarket = selected && ['Kerala', 'Across India', 'International'].includes(selected) ? selected : marketForRoute(canonicalPath)
+  const enquiryMarket = selected && ['Kerala', 'Chennai', 'Across India', 'International'].includes(selected) ? selected : marketForRoute(canonicalPath)
   return <CanopyStudio initialPath={canonicalPath} enquiryMarket={enquiryMarket} />
 }
 
